@@ -1,0 +1,72 @@
+# README — Evaluación Integral
+
+> **Curso:** ALGORITMO Y ESTRUCTURA DE DATOS BASADOS EN INTELIGENCIA ARTIFICIAL  
+> **Código:** 4682  
+> **Evaluación:** Evaluación Integral  
+
+## 1. Integrantes
+
+| Integrante | Rol | Aporte principal |
+|---|---|---|
+| Geraldine Khatrina Tudela Theo | Desarrolladora | Desarrollo de la Actividad 1: Planteamiento del problema; desarrollo de la Actividad 2: Implementación de estructuras estáticas con vector y matriz; y desarrollo de la Actividad 3: Implementación de listas simplemente y doblemente enlazadas con control de duplicados. |
+| | | |
+| | | |
+| | | |
+| | | |
+
+## 2. Descripción y objetivo
+
+**Problema:**  
+Un sistema de distribución y delivery urbano requiere gestionar rutas de traslado y pedidos desde un almacén central hacia distintas zonas de la ciudad. Para ello, es necesario organizar y procesar la información de distancias y rutas mediante estructuras de datos estáticas, así como administrar el registro y seguimiento de pedidos mediante estructuras dinámicas enlazadas evitando duplicados.
+
+**Objetivo:**  
+Modelar e implementar soluciones en Java para la gestión de zonas, distancias y pedidos de delivery urbano aplicando estructuras de datos estáticas (vectores y matrices) y estructuras dinámicas (listas simplemente y doblemente enlazadas), validando operaciones clave como inserción, búsqueda, recorrido, ordenamiento y eliminación.
+
+**Solución desarrollada:**  
+El equipo estructuró el desarrollo de forma modular a través de las actividades de la evaluación:
+- **Actividad 1:** Planteamiento del problema de distribución y delivery urbano, análisis del contexto, entradas, restricciones y pertinencia de las estructuras estáticas para representar zonas y rutas.
+- **Actividad 2 (`Actividad_2/`):** Implementación en Java de estructuras lineales estáticas para el manejo de zonas y distancias, incluyendo búsqueda, ordenamiento y consolidación estadística de rutas.
+- **Actividad 3 (`Actividad_3/`):** Implementación en Java de listas simplemente y doblemente enlazadas para la gestión de pedidos con control de duplicados, búsqueda, recorrido y eliminación.
+
+## 3. Cómo ejecutar o revisar
+
+```text
+El repositorio contiene los documentos PDF de las actividades y el código fuente en Java organizado en las carpetas Actividad_2/ y Actividad_3/ para el sistema de distribución y delivery urbano.
+```
+
+**Pasos de revisión:**
+1. Revisar en el repositorio GeraKTT/Evaluacion_Integral_ncr_4682 los archivos PDF (Actividad_1.pdf, Actividad_2.pdf, Actividad_3.pdf) y las carpetas Actividad_2/ y Actividad_3/.
+2. Abrir la carpeta correspondiente (Actividad_2 o Actividad_3) en IntelliJ IDEA (con JDK 21) o compilar los archivos .java desde consola.
+3. Ejecutar la clase Main.java de cada actividad para verificar la salida en consola de las operaciones implementadas.
+
+No publicar contraseñas, tokens, credenciales ni datos sensibles.
+
+## 4. Evidencias
+
+Evidencia 1: Documento de planteamiento del problema y modelado inicial (Actividad_1.pdf).
+
+Evidencia 2: Código fuente en Java de estructuras lineales estáticas en Actividad_2/ (Pedido.java, MapaRutas.java, Main.java) y documento Actividad_2.pdf.
+
+Evidencia 3: Código fuente en Java de listas simplemente y doblemente enlazadas en Actividad_3/ (Pedido.java, ListaSimplePedidos.java, ListaDoblePedidos.java, Main.java) y documento Actividad_3.pdf.
+
+## 5. Matriz de participación
+
+| Integrante | Desarrollo | Pruebas | Documentación | Exposición | Evidencia de participación |
+|---|---|---|---|---|---|
+| Geraldine Khatrina Tudela Theo | Alta | Media | Alta | Sí/No | Desarrollo de la Actividad 1 (planteamiento del problema), Actividad 2 (estructuras estáticas con vector y matriz) y Actividad 3 (listas simplemente y doblemente enlazadas), organización de carpetas y commits en GitHub. |
+| [Nombre 2] | [Alta/Media/Baja] | [Alta/Media/Baja] | [Alta/Media/Baja] | [Sí/No] | [Commits, avances, etc.] |
+| [Nombre 3] | [Alta/Media/Baja] | [Alta/Media/Baja] | [Alta/Media/Baja] | [Sí/No] | [Commits, avances, etc.] |
+| [Nombre 4] | [Alta/Media/Baja] | [Alta/Media/Baja] | [Alta/Media/Baja] | [Sí/No] | [Commits, avances, etc.] |
+| [Nombre 5] | [Alta/Media/Baja] | [Alta/Media/Baja] | [Alta/Media/Baja] | [Sí/No] | [Commits, avances, etc.] |
+
+## 6. Video de exposición
+
+**Video público de YouTube:** 
+- [https://www.youtube.com/watch?v=eF2kos8LJEE]
+
+Todos los integrantes deben participar en la exposición con sus cámaras prendidas y explicar el procedimiento, la solución desarrollada y las decisiones tomadas.
+
+## 7. Conclusiones
+- Modelado estático de zonas y rutas: El uso de un vector de zonas junto con una matriz cuadrada de $5 \times 5$ permite consultar distancias directas por índices, calcular métricas consolidadas de las rutas y ordenar distancias de forma sencilla para apoyar la planificación del delivery urbano.
+- Gestión dinámica de pedidos: Las listas simplemente y doblemente enlazadas permiten incorporar, buscar y eliminar pedidos de manera dinámica con validación de duplicados, ofreciendo en la lista doble recorridos bidireccionales y un ajuste directo de enlaces anterior y siguiente.
+- Coherencia entre modelado e implementación: Separar las responsabilidades en clases orientadas al dominio (Pedido, MapaRutas, ListaSimplePedidos, ListaDoblePedidos y Main) facilita mantener el código ordenado, legible y listo para futuras ampliaciones.
