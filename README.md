@@ -2,7 +2,9 @@
 
 > **Curso:** ALGORITMO Y ESTRUCTURA DE DATOS BASADOS EN INTELIGENCIA ARTIFICIAL  
 > **Código:** 4682  
-> **Evaluación:** Evaluación Integral  
+> **Evaluación:** Evaluación Integral
+> **Docente:** WILDER JULIO ESPINOZA BRAVO
+> > **Equipo:** Grupo 8
 
 ## 1. Integrantes
 
@@ -10,7 +12,7 @@
 |---|---|---|
 | Geraldine Khatrina Tudela Theo | Desarrolladora | Desarrollo de la Actividad 1: Planteamiento del problema; desarrollo de la Actividad 2: Implementación de estructuras estáticas con vector y matriz; y desarrollo de la Actividad 3: Implementación de listas simplemente y doblemente enlazadas con control de duplicados. |
 | mendoza chavez mijail|Desarrollador de algoritmos y estructuras de datos | Implementación de pilas (LIFO), colas (FIFO), recursividad y ordenamiento QuickSort. Desarrollo, pruebas y documentación de las actividades 4 y 5.|
-| | | |
+|Victor Manuel Fabricio Quispe Gonzales |Analista y Desarrollador | Desarrollo de las Actividades 6, 7 y 8: modelado de rutas con grafos (lista de adyacencia, BFS y A*), árbol binario de decisión con IA simbólica para priorización de despachos, informes PDF con diagramas y pruebas, y consolidación del README.|
 | | | |
 | | | |
 
@@ -35,6 +37,12 @@ El equipo estructuró el desarrollo de forma modular a través de las actividade
 
 - **Actividad 5:** Implementación de una función recursiva para calcular la distancia acumulada de los pedidos y del algoritmo de ordenamiento recursivo QuickSort para clasificarlos de menor a mayor distancia, identificando el caso base, las llamadas recursivas y la eficiencia computacional.
 
+- **Actividad 6 (`Actividad_6/`):** Modelado de la red urbana como un grafo no dirigido y ponderado mediante lista de adyacencia (`ArrayList<LinkedList<Arista>>`), comparando el recorrido BFS (menor cantidad de tramos) frente al algoritmo heurístico A* (`f(n) = g(n) + h(n)`) para obtener la ruta óptima en kilómetros.
+
+- **Actividad 7 (`Actividad_7/`):** Implementación de un árbol binario de decisión basado en IA simbólica (`Ejercicio_7.java`) con recorrido en preorden, cálculo de altura y conteo de hojas, que evalúa `esVip`, `distanciaKm` y `esHoraPunta` para clasificar la prioridad y modalidad de despacho de cada pedido.
+
+- **Actividad 8 (Integración y sustentación):** Consolidación del repositorio en GitHub, documentación técnica en `README.md` y sustentación grupal en video.
+- 
 ## 3. Cómo ejecutar o revisar
 
 ```text
@@ -78,7 +86,9 @@ A continuación, se presentan los códigos fuente desarrollados en Java mediante
 <img width="1855" height="926" alt="4 1" src="https://github.com/user-attachments/assets/2162a1cb-7cab-4778-93c4-55b1c40a49e9" />
 <img width="1717" height="652" alt="5 3" src="https://github.com/user-attachments/assets/93e92541-d8c8-46ba-8ec9-30b72527d894" />
 <img width="1632" height="801" alt="5 2" src="https://github.com/user-attachments/assets/def3ca03-98b9-48ce-ba65-1693f65937b2" />
+Evidencia 6 (Grafos y búsqueda BFS / A):* Código fuente en Actividad_6/src/Ejercicio_6.java y documento Actividad_6/Actividad_6.pdf con el diagrama del grafo ponderado no dirigido y la captura de prueba en consola.
 
+Evidencia 7 (Árbol de decisión e IA básica): Código fuente en Actividad_7/src/Ejercicio_7.java y documento Actividad_7/Actividad_7.pdf con el diagrama del árbol de decisión, análisis de IA simbólica y la captura de ejecución en consola.
 
 
 ## 5. Matriz de participación
@@ -87,7 +97,7 @@ A continuación, se presentan los códigos fuente desarrollados en Java mediante
 |---|---|---|---|---|---|
 | Geraldine Khatrina Tudela Theo | Alta | Media | Alta | Sí/No | Desarrollo de la Actividad 1 (planteamiento del problema), Actividad 2 (estructuras estáticas con vector y matriz) y Actividad 3 (listas simplemente y doblemente enlazadas), organización de carpetas y commits en GitHub. |
 | mendoza chavez mijail | Alta | Alta | Media | Sí | Desarrollo de las actividades 4 y 5, implementación de pilas, colas, recursividad y QuickSort, pruebas en IntelliJ IDEA y elaboración de informes técnicos |
-| [Nombre 3] | [Alta/Media/Baja] | [Alta/Media/Baja] | [Alta/Media/Baja] | [Sí/No] | [Commits, avances, etc.] |
+| Victor Manuel Fabricio Quispe Gonzales | Alta| Alta | Alta| [Sí/No] | Desarrollo de las Actividades 6 y 7 en Java (grafos con BFS/A* y árbol de decisión con IA simbólica), informes PDF con diagramas y capturas de ejecución |
 | [Nombre 4] | [Alta/Media/Baja] | [Alta/Media/Baja] | [Alta/Media/Baja] | [Sí/No] | [Commits, avances, etc.] |
 | [Nombre 5] | [Alta/Media/Baja] | [Alta/Media/Baja] | [Alta/Media/Baja] | [Sí/No] | [Commits, avances, etc.] |
 
@@ -99,11 +109,17 @@ A continuación, se presentan los códigos fuente desarrollados en Java mediante
 Todos los integrantes deben participar en la exposición con sus cámaras prendidas y explicar el procedimiento, la solución desarrollada y las decisiones tomadas.
 
 ## 7. Conclusiones
-- Modelado estático de zonas y rutas: El uso de un vector de zonas junto con una matriz cuadrada de $5 \times 5$ permite consultar distancias directas por índices, calcular métricas consolidadas de las rutas y ordenar distancias de forma sencilla para apoyar la planificación del delivery urbano.
-- Gestión dinámica de pedidos: Las listas simplemente y doblemente enlazadas permiten incorporar, buscar y eliminar pedidos de manera dinámica con validación de duplicados, ofreciendo en la lista doble recorridos bidireccionales y un ajuste directo de enlaces anterior y siguiente.
-- Coherencia entre modelado e implementación: Separar las responsabilidades en clases orientadas al dominio (Pedido, MapaRutas, ListaSimplePedidos, ListaDoblePedidos y Main) facilita mantener el código ordenado, legible y listo para futuras ampliaciones.
-- Gestión de pedidos mediante LIFO y FIFO: La implementación de pilas y colas permite organizar la atención de pedidos respetando su orden de llegada, mantener un historial de operaciones y deshacer la última atención, mejorando el control del proceso de distribución.
+Modelado estático de zonas y rutas: El uso de un vector de zonas junto con una matriz cuadrada de 5x5 permite consultar distancias directas por índices en tiempo constante O(1), calcular métricas consolidadas y ordenar distancias para apoyar la planificación inicial del delivery urbano.
 
-- Aplicación de recursividad y ordenamiento: El uso de funciones recursivas permite calcular las distancias acumuladas de los pedidos, mientras que el algoritmo QuickSort facilita su ordenamiento de menor a mayor distancia, apoyando la planificación de las entregas y el análisis de la eficiencia computacional.
+Gestión dinámica de pedidos: Las listas simplemente y doblemente enlazadas permiten insertar, buscar y eliminar pedidos dinámicamente con validación de duplicados, facilitando en la lista doble recorridos bidireccionales y ajustes directos de enlaces.
 
-- Validación e integración de funcionalidades: Las pruebas realizadas en IntelliJ IDEA permitieron comprobar el correcto funcionamiento de las estructuras LIFO y FIFO, el cálculo recursivo y el ordenamiento QuickSort, manteniendo la compatibilidad con la estructura de pedidos desarrollada en las actividades anteriores.
+Control de atención mediante LIFO y FIFO: La cola (FIFO) garantiza la atención equitativa de pedidos según orden de llegada, mientras que la pila (LIFO) permite mantener un historial de entregas atendidas y deshacer la última operación de forma inmediata.
+
+Recursividad y ordenamiento eficiente: La suma recursiva permite acumular distancias sin estructuras iterativas tradicionales, mientras que QuickSort organiza los pedidos de menor a mayor distancia aplicando el principio divide y vencerás.
+
+Optimización de rutas con grafos y A:* Representar la red urbana como un grafo ponderado con lista de adyacencia (O(V + E)) demostró que, mientras BFS solo minimiza la cantidad de tramos, el algoritmo heurístico A* (f(n) = g(n) + h(n)) aprovecha una heurística admisible para garantizar la ruta más corta real en kilómetros.
+
+Toma de decisiones con IA simbólica: El árbol binario de decisión ofrece alta interpretabilidad y control explícito de reglas para priorizar despachos según condición VIP, distancia y hora punta, funcionando sin grandes volúmenes de datos históricos y sirviendo como base para un futuro enfoque híbrido.
+
+Integración del sistema: Articular estructuras lineales y no lineales sobre un mismo dominio de delivery urbano demuestra que el rendimiento y la calidad de las decisiones del software dependen directamente de elegir la estructura adecuada para cada subproblema.
+Última actualización: 15/12/2026
