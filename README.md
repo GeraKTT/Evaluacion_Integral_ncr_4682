@@ -63,6 +63,24 @@ Evidencia 2: Código fuente en Java de estructuras lineales estáticas en Activi
 
 Evidencia 3: Código fuente en Java de listas simplemente y doblemente enlazadas en Actividad_3/ (Pedido.java, ListaSimplePedidos.java, ListaDoblePedidos.java, Main.java) y documento Actividad_3.pdf.
 
+Desarrollo y evidencias de las actividades 4 y 5
+
+Como complemento a las estructuras de datos implementadas en las actividades anteriores, se desarrollaron nuevas funcionalidades orientadas a la gestión y procesamiento de pedidos dentro del sistema de distribución y delivery urbano.
+
+En la actividad 4 se implementaron estructuras LIFO y FIFO para gestionar el historial y la atención de pedidos, mientras que en la actividad 5 se aplicaron técnicas de recursividad y el algoritmo QuickSort para calcular distancias acumuladas y ordenar los pedidos.
+
+A continuación, se presentan los códigos fuente desarrollados en Java mediante IntelliJ IDEA, junto con las evidencias de ejecución que demuestran el correcto funcionamiento de las operaciones implementadas.
+
+<img width="1826" height="792" alt="5 1" src="https://github.com/user-attachments/assets/3914f501-6ec7-4f25-b874-67caa6058af3" />
+<img width="1782" height="912" alt="4 4" src="https://github.com/user-attachments/assets/7c8f4fd1-1774-4bb9-a10a-7cc2efaaf2e6" />
+<img width="1786" height="857" alt="4 3" src="https://github.com/user-attachments/assets/e77e2172-c622-4478-b628-b20f404d10f3" />
+<img width="1750" height="867" alt="4 2" src="https://github.com/user-attachments/assets/7af1a061-2ee8-457a-9021-2767f40a2057" />
+<img width="1855" height="926" alt="4 1" src="https://github.com/user-attachments/assets/2162a1cb-7cab-4778-93c4-55b1c40a49e9" />
+<img width="1717" height="652" alt="5 3" src="https://github.com/user-attachments/assets/93e92541-d8c8-46ba-8ec9-30b72527d894" />
+<img width="1632" height="801" alt="5 2" src="https://github.com/user-attachments/assets/def3ca03-98b9-48ce-ba65-1693f65937b2" />
+
+
+
 ## 5. Matriz de participación
 
 | Integrante | Desarrollo | Pruebas | Documentación | Exposición | Evidencia de participación |
