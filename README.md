@@ -9,7 +9,7 @@
 | Integrante | Rol | Aporte principal |
 |---|---|---|
 | Geraldine Khatrina Tudela Theo | Desarrolladora | Desarrollo de la Actividad 1: Planteamiento del problema; desarrollo de la Actividad 2: Implementación de estructuras estáticas con vector y matriz; y desarrollo de la Actividad 3: Implementación de listas simplemente y doblemente enlazadas con control de duplicados. |
-| | | |
+| mendoza chavez mijail|Desarrollador de algoritmos y estructuras de datos | Implementación de pilas (LIFO), colas (FIFO), recursividad y ordenamiento QuickSort. Desarrollo, pruebas y documentación de las actividades 4 y 5.|
 | | | |
 | | | |
 | | | |
