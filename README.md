@@ -19,14 +19,21 @@
 **Problema:**  
 Un sistema de distribución y delivery urbano requiere gestionar rutas de traslado y pedidos desde un almacén central hacia distintas zonas de la ciudad. Para ello, es necesario organizar y procesar la información de distancias y rutas mediante estructuras de datos estáticas, así como administrar el registro y seguimiento de pedidos mediante estructuras dinámicas enlazadas evitando duplicados.
 
+-Asimismo, se requiere gestionar la atención de pedidos respetando su orden de llegada, mantener un historial de operaciones que permita deshacer la última atención y aplicar algoritmos recursivos para calcular distancias acumuladas y organizar los pedidos según su distancia de entrega.
+
 **Objetivo:**  
 Modelar e implementar soluciones en Java para la gestión de zonas, distancias y pedidos de delivery urbano aplicando estructuras de datos estáticas (vectores y matrices) y estructuras dinámicas (listas simplemente y doblemente enlazadas), validando operaciones clave como inserción, búsqueda, recorrido, ordenamiento y eliminación.
+
+Complementar el sistema mediante la implementación de pilas (LIFO) y colas (FIFO), así como algoritmos de recursividad y ordenamiento QuickSort, permitiendo gestionar la atención de pedidos y facilitar el análisis de las distancias de distribución.
 
 **Solución desarrollada:**  
 El equipo estructuró el desarrollo de forma modular a través de las actividades de la evaluación:
 - **Actividad 1:** Planteamiento del problema de distribución y delivery urbano, análisis del contexto, entradas, restricciones y pertinencia de las estructuras estáticas para representar zonas y rutas.
 - **Actividad 2 (`Actividad_2/`):** Implementación en Java de estructuras lineales estáticas para el manejo de zonas y distancias, incluyendo búsqueda, ordenamiento y consolidación estadística de rutas.
 - **Actividad 3 (`Actividad_3/`):** Implementación en Java de listas simplemente y doblemente enlazadas para la gestión de pedidos con control de duplicados, búsqueda, recorrido y eliminación.
+- - **Actividad 4:** Implementación en Java de estructuras LIFO y FIFO mediante una pila para gestionar el historial de pedidos atendidos y una cola para procesar pedidos pendientes según su orden de llegada. Se incorpora la funcionalidad de deshacer la última atención y reincorporar el pedido a la cola.
+
+- **Actividad 5:** Implementación de una función recursiva para calcular la distancia acumulada de los pedidos y del algoritmo de ordenamiento recursivo QuickSort para clasificarlos de menor a mayor distancia, identificando el caso base, las llamadas recursivas y la eficiencia computacional.
 
 ## 3. Cómo ejecutar o revisar
 
