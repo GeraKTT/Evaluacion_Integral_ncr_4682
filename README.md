@@ -45,6 +45,13 @@ El repositorio contiene los documentos PDF de las actividades y el código fuent
 1. Revisar en el repositorio GeraKTT/Evaluacion_Integral_ncr_4682 los archivos PDF (Actividad_1.pdf, Actividad_2.pdf, Actividad_3.pdf) y las carpetas Actividad_2/ y Actividad_3/.
 2. Abrir la carpeta correspondiente (Actividad_2 o Actividad_3) en IntelliJ IDEA (con JDK 21) o compilar los archivos .java desde consola.
 3. Ejecutar la clase Main.java de cada actividad para verificar la salida en consola de las operaciones implementadas.
+4. Abrir el proyecto correspondiente a las actividades 4 y 5 en IntelliJ IDEA, utilizando JDK 21, y ejecutar la clase `Main.java`.
+
+5. Verificar la actividad 4 mediante la atención de pedidos en orden de llegada (FIFO), el registro del historial de pedidos atendidos (LIFO) y la operación de deshacer la última atención.
+
+6. Verificar la actividad 5 mediante el cálculo recursivo de las distancias acumuladas y el ordenamiento de pedidos de menor a mayor distancia utilizando QuickSort.
+
+7. Revisar los resultados obtenidos en consola y los informes correspondientes a las actividades 4 y 5 como evidencia de su correcto funcionamiento.
 
 No publicar contraseñas, tokens, credenciales ni datos sensibles.
 
