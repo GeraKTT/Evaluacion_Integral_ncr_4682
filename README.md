@@ -86,7 +86,7 @@ A continuación, se presentan los códigos fuente desarrollados en Java mediante
 | Integrante | Desarrollo | Pruebas | Documentación | Exposición | Evidencia de participación |
 |---|---|---|---|---|---|
 | Geraldine Khatrina Tudela Theo | Alta | Media | Alta | Sí/No | Desarrollo de la Actividad 1 (planteamiento del problema), Actividad 2 (estructuras estáticas con vector y matriz) y Actividad 3 (listas simplemente y doblemente enlazadas), organización de carpetas y commits en GitHub. |
-| mendoza chavez mijail | [Alta] | [Alta] | [Media] | [Sí] | [Desarrollo de las actividades 4 y 5, implementación de pilas, colas, recursividad y QuickSort, pruebas en IntelliJ IDEA y elaboración de informes técnicos] |
+| mendoza chavez mijail | Alta | Alta | Media | Sí | Desarrollo de las actividades 4 y 5, implementación de pilas, colas, recursividad y QuickSort, pruebas en IntelliJ IDEA y elaboración de informes técnicos |
 | [Nombre 3] | [Alta/Media/Baja] | [Alta/Media/Baja] | [Alta/Media/Baja] | [Sí/No] | [Commits, avances, etc.] |
 | [Nombre 4] | [Alta/Media/Baja] | [Alta/Media/Baja] | [Alta/Media/Baja] | [Sí/No] | [Commits, avances, etc.] |
 | [Nombre 5] | [Alta/Media/Baja] | [Alta/Media/Baja] | [Alta/Media/Baja] | [Sí/No] | [Commits, avances, etc.] |
@@ -102,3 +102,8 @@ Todos los integrantes deben participar en la exposición con sus cámaras prendi
 - Modelado estático de zonas y rutas: El uso de un vector de zonas junto con una matriz cuadrada de $5 \times 5$ permite consultar distancias directas por índices, calcular métricas consolidadas de las rutas y ordenar distancias de forma sencilla para apoyar la planificación del delivery urbano.
 - Gestión dinámica de pedidos: Las listas simplemente y doblemente enlazadas permiten incorporar, buscar y eliminar pedidos de manera dinámica con validación de duplicados, ofreciendo en la lista doble recorridos bidireccionales y un ajuste directo de enlaces anterior y siguiente.
 - Coherencia entre modelado e implementación: Separar las responsabilidades en clases orientadas al dominio (Pedido, MapaRutas, ListaSimplePedidos, ListaDoblePedidos y Main) facilita mantener el código ordenado, legible y listo para futuras ampliaciones.
+- Gestión de pedidos mediante LIFO y FIFO: La implementación de pilas y colas permite organizar la atención de pedidos respetando su orden de llegada, mantener un historial de operaciones y deshacer la última atención, mejorando el control del proceso de distribución.
+
+- Aplicación de recursividad y ordenamiento: El uso de funciones recursivas permite calcular las distancias acumuladas de los pedidos, mientras que el algoritmo QuickSort facilita su ordenamiento de menor a mayor distancia, apoyando la planificación de las entregas y el análisis de la eficiencia computacional.
+
+- Validación e integración de funcionalidades: Las pruebas realizadas en IntelliJ IDEA permitieron comprobar el correcto funcionamiento de las estructuras LIFO y FIFO, el cálculo recursivo y el ordenamiento QuickSort, manteniendo la compatibilidad con la estructura de pedidos desarrollada en las actividades anteriores.
